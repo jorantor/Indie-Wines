@@ -1,14 +1,16 @@
 <!DOCTYPE html><!--  This site was created in Webflow. https://webflow.com  --><!--  Last Published: Fri Nov 06 2026 07:32:40 GMT+0000 (Coordinated Universal Time)  -->
-<html data-wf-page="6abc581af020f6d49cf870e8" data-wf-site="6abc5818f020f6d49cf870e5">
+<html lang="en" data-wf-page="6abc581af020f6d49cf870e8" data-wf-site="6abc5818f020f6d49cf870e5">
 <head>
   <meta charset="utf-8">
+  <link rel="preload" as="image" type="image/avif" href="images/indie-wine-patio-evening-gathering.avif" fetchpriority="high">
+  <meta property="og:url" content="https://www.indiewines.space/">
   <title>Private Events in San Francisco | Indie Wine &amp; Beer Bar</title>
-  <meta content="Discover wine tastings and host private events at Indie Wine &amp; Beer Bar near Levi Plaza in San Francisco." name="description">
+  <meta content="Host a private dinner, corporate reception or wine tasting at Indie Wine &amp; Beer Bar in San Francisco. Explore indoor spaces and the patio near Levi Plaza." name="description">
   <meta content="Private Events in San Francisco | Indie Wine &amp; Beer Bar" property="og:title">
-  <meta content="Discover wine tastings and host private events at Indie Wine &amp; Beer Bar near Levi Plaza in San Francisco." property="og:description">
+  <meta content="Host a private dinner, corporate reception or wine tasting at Indie Wine &amp; Beer Bar in San Francisco. Explore indoor spaces and the patio near Levi Plaza." property="og:description">
   <meta content="https://cdn.prod.website-files.com/6abc5818f020f6d49cf870e5/6ad6cb5bcf81c134528df884_indie-wine-sf-fire-pit-conversation.png" property="og:image">
   <meta content="Private Events in San Francisco | Indie Wine &amp; Beer Bar" name="twitter:title">
-  <meta content="Discover wine tastings and host private events at Indie Wine &amp; Beer Bar near Levi Plaza in San Francisco." name="twitter:description">
+  <meta content="Host a private dinner, corporate reception or wine tasting at Indie Wine &amp; Beer Bar in San Francisco. Explore indoor spaces and the patio near Levi Plaza." name="twitter:description">
   <meta property="og:type" content="website">
   <meta content="summary_large_image" name="twitter:card">
   <meta content="width=device-width, initial-scale=1" name="viewport">
@@ -45,6 +47,7 @@
         "streetAddress": "175 Green Street",
         "addressLocality": "San Francisco",
         "addressRegion": "CA",
+        "postalCode": "94111",
         "addressCountry": "US"
       },
       "acceptsReservations": true,
@@ -57,7 +60,7 @@
       "@id": "https://www.indiewines.space/#webpage",
       "url": "https://www.indiewines.space/",
       "name": "Private Events in San Francisco | Indie Wine & Beer Bar",
-      "description": "Private gatherings, wine tastings, seated dinners, and patio receptions at Indie Wine & Beer Bar near Levi Plaza.",
+      "description": "Host a private dinner, corporate reception or wine tasting at Indie Wine & Beer Bar in San Francisco. Explore indoor spaces and the patio near Levi Plaza.",
       "inLanguage": "en-US",
       "about": {
         "@id": "https://www.indiewines.space/#indie-wine"
@@ -123,6 +126,7 @@
       </div>
     </div>
   </div>
+  <main>
   <section class="hero-section">
     <div class="w-layout-blockcontainer hero-container w-container">
       <div class="hero-layout">
@@ -146,7 +150,7 @@
         <div class="spaces-header">
           <div class="spaces-header-content">
             <div class="heading-wrapper">
-              <h3 class="heading-2">A wine bar made for <span class="italic">staying a while</span></h3>
+              <h2 class="heading-2">A wine bar made for <span class="italic">staying a while</span></h2>
             </div>
             <div>Discover an industrial space built around the pleasure of sharing wine.</div>
           </div>
@@ -614,7 +618,7 @@
       <h2 class="heading-2 cream-txt">Start your <span class="text-span-7">event</span> inquiry</h2>
       <div class="form-block w-form">
         <form id="email-form" name="indie-event-inquiry" data-name="Indie Wine Event Inquiry" action="https://formspree.io/f/xkjjeaeg" method="post" class="form-2">
-          <p class="indie-form-guidance">All fields are required. For company or comments, write “None” if not applicable. For an undecided date or time, write “TBD.”</p>
+          <p class="indie-form-guidance">All fields are required unless marked optional. For company or comments, write “None” if not applicable. For an undecided date or time, write “TBD.”</p>
           <div class="div-block-10">
             <div class="div-form"><label for="indie-name" class="field-label">Name</label><input class="text-field w-input" autocomplete="name" maxlength="256" name="Name" data-name="Name" placeholder="Your name" type="text" id="indie-name" required=""><label for="indie-email" class="field-label">Email</label><input class="text-field w-input" autocomplete="email" maxlength="256" name="email" data-name="Email" placeholder="you@company.com" type="email" id="indie-email" required=""><label for="indie-phone" class="field-label">Phone</label><input class="text-field w-input" autocomplete="tel" maxlength="256" name="Phone" data-name="Phone" placeholder="Your phone number" type="tel" id="indie-phone" required=""><label for="indie-company" class="field-label">Company</label><input class="text-field w-input" autocomplete="organization" maxlength="256" name="Company" data-name="Company" placeholder="Company or organization" type="text" id="indie-company" required=""></div>
             <div class="div-form"><label for="indie-event-date" class="field-label">Event Date</label><input class="text-field w-input" maxlength="256" name="Event Date" data-name="Event Date" placeholder="Preferred date or flexible dates" type="text" id="indie-event-date" required=""><label for="indie-event-type" class="field-label">Event Type</label><select id="indie-event-type" name="Event-Type" data-name="Event Type" required="" class="text-field w-select">
@@ -633,6 +637,20 @@
                 <option value="Other">Other</option>
               </select><label for="indie-guest-count" class="field-label">Guest Count</label><input class="text-field w-input" maxlength="256" name="Guest Count" step="1" data-name="Guest Count" min="1" placeholder="Approximate number of guests" type="number" id="indie-guest-count" required=""><label for="indie-start-time" class="field-label">Start Time</label><input class="text-field w-input" maxlength="256" name="Start Time" data-name="Start Time" placeholder="For example, 6:00 p.m." type="text" id="indie-start-time" required=""></div>
           </div>
+          <div class="div-block-12">
+            <label for="indie-discovery-source" class="field-label">How did you hear about us? (optional)</label>
+            <select id="indie-discovery-source" name="Discovery-Source" data-name="Discovery Source" class="text-field w-select">
+              <option value="">Select an option</option>
+              <option>Google Search</option>
+              <option>Google Maps</option>
+              <option>Instagram</option>
+              <option>San Francisco Wine Center</option>
+              <option>Venue directory</option>
+              <option>Attended an event here</option>
+              <option>Word of mouth</option>
+              <option>Other</option>
+            </select>
+          </div>
           <div class="div-block-12"><label for="indie-comments" class="field-label">Additional Comments</label><textarea required="" placeholder="Tell us about your plans, budget, or any special requests." maxlength="5000" id="indie-comments" name="Additional Comments" data-name="Additional Comments" class="text-field w-input"></textarea></div>
           <div class="div-block-13"><input type="submit" data-wait="Sending…" class="button-2 w-button" value="Send Event Inquiry"></div>
         </form>
@@ -645,6 +663,7 @@
       </div>
     </div>
   </div>
+  </main>
   <section id="Footer" class="footer-subscribe">
     <div class="footer-container">
       <div class="footer-logos">
