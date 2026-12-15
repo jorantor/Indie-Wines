@@ -1,6 +1,12 @@
 <!DOCTYPE html><!--  This site was created in Webflow. https://webflow.com  --><!--  Last Published: Fri Nov 06 2026 07:32:40 GMT+0000 (Coordinated Universal Time)  -->
 <html lang="en" data-wf-page="6abc581af020f6d49cf870e8" data-wf-site="6abc5818f020f6d49cf870e5">
 <head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5KJB9S3S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="utf-8">
   <link rel="preload" as="image" type="image/avif" href="images/indie-wine-patio-evening-gathering.avif" fetchpriority="high">
   <meta property="og:url" content="https://www.indiewines.space/">
@@ -720,7 +726,21 @@
           headers: { 'Accept': 'application/json' }
         });
         if (!response.ok) throw new Error('Submission failed');
-        window.location.assign('/thank-you.html');
+        // Count only accepted inquiries. Tracking must never block confirmation.
+        var redirect = function () { window.location.assign('/thank-you.html'); };
+        var fallback = setTimeout(redirect, 1000);
+        try {
+          window.gtag('event', 'generate_lead', {
+            send_to: 'G-9SC53LZ0LV',
+            event_callback: function () {
+              clearTimeout(fallback);
+              redirect();
+            }
+          });
+        } catch (trackingError) {
+          clearTimeout(fallback);
+          redirect();
+        }
       } catch (error) {
         errorBox.textContent = 'Your inquiry could not be sent. Please try again.';
         errorBox.style.display = 'block';
