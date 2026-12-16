@@ -2923,3 +2923,59 @@
   .configuration-overview .capacity { flex-shrink: 0; gap: 6px; font-size: 12px; }
   .configuration-overview .capacity .card-eyebrow { font-size: 10px; }
 }
+
+/* Responsive galleries: keep this block when refreshing the Webflow export. */
+.section-spaces .spaces-container { align-items: stretch; gap: 10px; max-width: none; }
+.section-spaces .space-media { position: relative; width: 35%; flex: 0 1 35%; min-width: 0; min-height: 600px; aspect-ratio: 3 / 4; height: auto; }
+.section-spaces .image-11 { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.section-spaces .spaces-layout { width: 65%; min-width: 0; display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 10px; }
+.section-spaces .spaces-header,
+.section-spaces .spaces-gallery { flex: 1 1 0; min-height: 0; }
+.section-spaces .spaces-header { align-items: stretch; gap: 10px; }
+.section-spaces .spaces-header-content { min-width: 0; width: calc((100% - 10px) / 2); flex: 1 1 0; }
+.section-spaces .space-header-images { width: calc((100% - 10px) / 2); min-width: 0; flex: 1 1 0; aspect-ratio: auto; }
+.section-spaces .spaces-header-image { height: 100%; aspect-ratio: auto; }
+.section-spaces .spaces-gallery { display: flex; flex-direction: column; }
+.section-spaces .invitation-media-layout { display: flex; flex: 1 1 0; min-height: 0; align-items: stretch; gap: 10px; padding: 0; }
+.section-spaces .spaces-wrapper { position: relative; width: calc((100% - 10px) / 2); min-width: 0; height: auto; min-height: 0; flex: 1 1 0; aspect-ratio: auto; overflow: hidden; border-radius: 5px; }
+.section-spaces .indie-wine-spaces-wrapper,
+.section-spaces .indie-wine-spaces.four { width: 100%; height: 100%; margin: 0; aspect-ratio: auto; background-image: none; }
+.section-spaces .indie-picture { position: absolute; inset: 0; display: block; width: 100%; max-width: none; height: 100%; object-fit: cover; }
+.section-spaces .indie-picture.lounge { object-position: 50% 55%; }
+.section-spaces .indie-picture.bar { object-position: 50% 15%; }
+.patio-section .patio-container { align-items: stretch; gap: 15px; }
+.patio-section .food-media { width: calc((100% - 15px) / 2); min-width: 0; flex: 1 1 0; justify-content: flex-start; gap: 15px; }
+.patio-section .div-3,
+.patio-section .div-14 { height: clamp(380px, 24vw, 480px); flex: 0 0 auto; min-width: 0; }
+.patio-section .div-3,
+.patio-section .div-4 { position: relative; overflow: hidden; border-radius: 5px; }
+.patio-section .div { height: clamp(260px, 19vw, 360px); display: flex; gap: 15px; flex: 0 0 auto; }
+.patio-section .div-4 { width: calc((100% - 15px) / 2); min-width: 0; height: 100%; flex: 1 1 0; }
+.patio-section .div-3 img,
+.patio-section .div-4 img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.patio-section .image-15.patio-one { object-position: 50% 50%; }
+@media screen and (max-width: 991px) {
+  .section-spaces .spaces-container { flex-direction: column; align-items: stretch; padding: 0; gap: 15px; }
+  .section-spaces .space-media { width: 100%; flex: none; min-height: 0; height: auto; aspect-ratio: 4 / 3; }
+  .section-spaces .spaces-layout { width: 100%; height: auto; gap: 15px; }
+  .section-spaces .spaces-header { width: 100%; flex: none; flex-direction: column; gap: 15px; }
+  .section-spaces .spaces-header-content { width: 100%; flex: none; }
+  .section-spaces .space-header-images,
+  .section-spaces .spaces-wrapper { width: 100%; flex: none; height: auto; min-height: 0; aspect-ratio: 4 / 3; margin: 0; padding: 0; }
+  .section-spaces .spaces-header-image { height: 100%; }
+  .section-spaces .spaces-gallery { width: 100%; flex: none; margin: 0; padding: 0; }
+  .section-spaces .invitation-media-layout { width: 100%; flex: none; flex-direction: column; gap: 15px; margin: 0; padding: 0; }
+  .patio-section .patio-container { flex-direction: column; }
+  .patio-section .food-media { width: 100%; flex: none; }
+  .patio-section .div-3 { height: auto; aspect-ratio: 16 / 9; }
+  .patio-section .div-14 { height: auto; padding: 24px 20px; }
+  .patio-section .div { height: auto; }
+  .patio-section .div-4 { height: auto; aspect-ratio: 4 / 3; }
+}
+@media screen and (max-width: 767px) {
+  .patio-section .div { flex-direction: column; }
+  .patio-section .div-4 { width: 100%; flex: none; }
+}
+@media screen and (max-width: 479px) {
+  .patio-section .div-3 { aspect-ratio: 4 / 3; }
+}
